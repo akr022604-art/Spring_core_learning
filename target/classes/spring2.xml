@@ -6,7 +6,7 @@
 
     <!-- bean definitions here -->
 
-<bean id="dev" class="com.DemoSpring.Dev"> 
+ <!-- <bean id="dev" class="com.DemoSpring.Dev" autowire="byName">  by using autowiring by name  -->
 <!-- <property name="age" value="22"></property>   for setter injection  -->
 
 <!-- <constructor-arg value="21"></constructor-arg>    for constuctor injection -->
@@ -14,9 +14,15 @@
 <!-- <property name="laptop" ref="lap1"></property>   setter injection -->
 
 
-<constructor-arg ref="lap1"></constructor-arg>
-</bean>
+<!-- <constructor-arg ref="lap1"></constructor-arg>  for constructor injection -->
 
-<bean id="lap1" class="com.DemoSpring.Laptop"></bean>
+
+<!-- </bean> -->
+<bean id="dev" class="com.DemoSpring.Dev" autowire="byType"></bean>
+
+<bean id="com" class="com.DemoSpring.Laptop"></bean>
+<bean id="desk" class="com.DemoSpring.Desktop" primary="true"></bean>
 
 </beans>
+
+
