@@ -9,9 +9,14 @@
 <bean id="dev" class="com.DemoSpring.Dev"> 
 <!-- <property name="age" value="22"></property>   for setter injection  -->
 
-<constructor-arg value="21"></constructor-arg><!-- for constuctor injection -->
+<!-- <constructor-arg value="21"></constructor-arg>    for constuctor injection -->
+
+<!-- <property name="laptop" ref="lap1"></property>   setter injection -->
+
+
+<constructor-arg ref="lap1"></constructor-arg>
 </bean>
 
-<bean id="laptop" class="com.DemoSpring.Laptop"></bean>
+<bean id="lap1" class="com.DemoSpring.Laptop"></bean>
 
 </beans>

@@ -13,7 +13,7 @@ public class App
     {
     	ApplicationContext context=new  ClassPathXmlApplicationContext("spring2.xml");
     	 Dev d=context.getBean(Dev.class);
-    	 System.out.println(d.getAge());
+    	 d.build();
     	    }
     
 }
